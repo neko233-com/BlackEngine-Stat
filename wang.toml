@@ -1,6 +1,6 @@
 [package]
 name = "blackengine-stat"
-version = "0.1.0"
+version = "0.1.1"
 entry = "src/Lib.wang"
 description = "Engine stat runtime for BlackEngine: stat definitions with bounds, base values, flat/percent modifiers, modifier sources, clamping, events, JSON config"
 authors = ["Neko"]
